@@ -18,7 +18,6 @@ APPEND ~STATE.IDS~ ~0x80101FEF CD_STATE_NOTVALID~ UNLESS ~CD_STATE_NOTVALID~
 
 INCLUDE ~%MOD_FOLDER%/lib/gw_functions.tpa~						// Loads macros and functions library dealing with tooltip appending and specific EE items descriptions.
 INCLUDE ~%MOD_FOLDER%/lib/gw_convert_inventory_bam_to_ee.tpa~	// Loads function converting inventory BAMs to EE.
-INCLUDE ~%MOD_FOLDER%/lib/fl#add_kit_ee.tpa~
 
 ACTION_IF is_eet BEGIN
 	INCLUDE ~%MOD_FOLDER%/lib/eet.tph~
@@ -87,28 +86,6 @@ ACTION_IF is_ee BEGIN
 	COMPILE ~%MOD_FOLDER%/dialogue/ee.d~
 END
 
-// Fate Spirit
-// -----------
-ACTION_IF is_eet BEGIN
-	EXTEND_TOP ~ar4500.bcs~ ~%MOD_FOLDER%\scripts\eetyeslick.baf~
-	INCLUDE ~EET/other/EET_functions.tph~
-	LAF ~EET_NPC_TRANSITION~
-		INT_VAR
-			type = 2
-		STR_VAR
-			dv = "LK#YESLK"
-			override_SoA = "lk#yesl"
-			override_ToB = "lk#yes25"
-			dialog_ToB = "LK#YES25"
-			traFile = EVAL "yeslicknpc/translations/%LANGUAGE%/fatesp.tra"
-			string = "@0"
-			stringPosDV = "Wilson"
-	END
-END ELSE BEGIN
-	COMPILE ~%MOD_FOLDER%/dialogue/fatesp.d~
-END
-
-
 /* ----------------------------- *
  *  Copying files and creatures  *
  * ----------------------------- */
@@ -137,6 +114,7 @@ END ELSE BEGIN
 	COPY ~%MOD_FOLDER%/bam~	~override~
 END
 
+
 // Copy creatures
 // --------------
 COPY ~%MOD_FOLDER%/creatures/lk#yesl.cre~		~override/lk#yesl.cre~
@@ -155,6 +133,7 @@ COPY ~%MOD_FOLDER%/creatures/lk#yesl.cre~		~override/lk#yesl.cre~
 	WRITE_ASCIIE DIALOG          ~%DEST_RES%~ #8
 	WRITE_ASCIIE DEATHVAR        ~LK#YESLK~ #32
 	WRITE_ASCIIE SCRIPT_OVERRIDE ~%DEST_RES%~ #8
+	REPLACE_CRE_ITEM ~lk#yesw~ #0 #0 #0 ~IDENTIFIED~ ~weapon1~ EQUIP
 	SAY BIO @32					/* When asked about his past, Yeslick chuckles grimly. "There ain't nothin' there ye be wantin' to know, young 'un. Trust me." From what you have gleaned, Yeslick is peculiar for a dwarf; a follower of Vergadain, the Dwarven god of wealth and luck and Clangeddin, Dwarven god of war, he is an unassuming companion with an aversion to alcohol and the undead. You know little about his history beyond that he grew up in the Dales to the north and that heat makes him extremely irritable. */
 //  SAY MORALE ~~
 	SAY LEADER @33				/* Slow and steady while I'm leader. */
@@ -201,6 +180,35 @@ COPY ~%MOD_FOLDER%/creatures/lk#yesl.cre~		~override/lk#yesl.cre~
 	SAY PICKED_POCKET @69		/* 'Twould be good if you tithed a few coins now and then. The favour of gods is worth a few gold. */
 BUT_ONLY
 
+	// Variable used by FUNCTION GW_FIND_DLG_RESPONSE_STRING to find after which transition NPC will be recalled by Fate Spirit.
+			OUTER_SET fatesp_string = 65027  // Yoshimo
+
+// Fate Spirit
+// -----------
+ACTION_IF is_eet BEGIN
+//	EXTEND_TOP ~ar4500.bcs~ ~%MOD_FOLDER%\scripts\eetyeslick.baf~
+	INCLUDE ~EET/other/EET_functions.tph~
+	LAF ~EET_NPC_TRANSITION~
+		INT_VAR
+			type = 2
+			default_ToB = 1					//controls if NPC should be spawnable in ToB when the game has been started in ToB (no by default - 0)
+			clean_ToB = 1
+		STR_VAR
+			dv = "LK#YESLK"
+			override_SoA = "lk#yesl"
+			override_ToB = "lk#yes25"
+			dialog_ToB = "LK#YES25"
+			cre_ToB = "lk#yes25"
+			traFile = EVAL "yeslicknpc/translations/%LANGUAGE%/fatesp.tra"
+			string = "@0"
+			stringPosDV = "Wilson"
+			clean_ToB_DV = "Yeslick"
+	END
+END ELSE BEGIN
+		INCLUDE ~%MOD_FOLDER%/lib/gw_dlg_functions.tpa~
+	COMPILE EVALUATE_BUFFER ~%MOD_FOLDER%/dialogue/fatesp.d~
+END
+
 
 /* --------- *
  *  Appends  *
@@ -215,7 +223,17 @@ APPEND ~pdialog.2da~ ~LK#YESLK LK#YESP LK#YESJ LK#YESD LK#YE25P LK#YE25J LK#YE25
 /* ------- *
  *  Items  *
  * -------- */
-COPY ~%MOD_FOLDER%/items/lk#yesw.itm~ ~override~
+// COPY ~%MOD_FOLDER%/items/lk#yesw.itm~ ~override~
+
+COPY_EXISTING ~HAMM04.itm~ ~override/lk#yesw.itm~
+	WRITE_ASCII 0x3a ~lk#yesw~
+	LPF ALTER_ITEM_HEADER 
+		INT_VAR 
+			check_headers = 1
+		STR_VAR 
+			icon = ~lk#yesw~
+	END
+      LPF ALTER_EFFECT INT_VAR match_opcode = 7 match_parameter2 = 21 parameter1 = 50 END 
 
 
 /* ----------- *

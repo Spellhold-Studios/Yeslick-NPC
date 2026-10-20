@@ -20,17 +20,17 @@ END
 
 IF ~~Yjoind
   SAY @11 /* A wizard, ye say? Sounds like an excitin' quest ta me! Count me in, and we'll show that wizard what happens when ye mess with <CHARNAME> and Yeslick Orothiar! */
-  IF ~~ DO ~JoinParty() SetGlobal("LK#YeslickJoined","LOCALS",1)~ EXIT
+  IF ~~ DO ~SetGlobal("LK#YeslickJoined","LOCALS",1) JoinParty()~ EXIT
 END
 
 IF ~~ Yjoine
   SAY @12 /* What sort of vile bastards could be so cruel as ta lock away poor Imoen? Worry not, <CHARNAME>! Iffin' there's anyone more willin' ta find Imoen than ye, it'd be me. I won't rest one bit until our search fer the poor lass is done! */
-  IF ~~ DO ~JoinParty() SetGlobal("LK#YeslickJoined","LOCALS",1)~ EXIT
+  IF ~~ DO ~SetGlobal("LK#YeslickJoined","LOCALS",1) JoinParty()~ EXIT
 END
 
 IF ~~ Yjoinf
   SAY @13 /* Oh... oh, aye. I understand. If me old legs weren't so damn useless, maybe I coulda made it here sooner and had been of more use ta ye. Iffin' ye need me, I'll be in the Thunderhead Tavern. May as well try the local ale ta make the trip seem more worthwhile, eh? */
-  IF ~~ DO ~SetGlobal("LK#YeslickTavernSpawn","GLOBAL",1) MoveToPoint([0.0]) Wait(2) DestroySelf()~ EXIT
+  IF ~~ DO ~EscapeAreaMove("AR0509",408,491,6)~ EXIT
 END
 
 IF ~~ Yjoing
