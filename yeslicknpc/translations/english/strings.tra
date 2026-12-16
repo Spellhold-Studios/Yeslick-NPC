@@ -8,7 +8,7 @@
 Advantages:
 
 - 8th level: May cast Spiritual Axe once per day.
-- 14th level: 14: May cast Clangeddin's Strength once per day. It works as the wizard spell of the same name.
+- 14th level: May cast Clangeddin's Strength once per day. It works as the wizard spell of the same name.
 - 16th level: May cast Axe Storm of Clangeddin once per day. It works as Blade Barrier cleric spell.
 
 SPIRITUAL AXE: By calling upon Clangeddin, the caster of a Spiritual Axe spell brings into existence a magical axe, which <PRO_HESHE> can use for the duration of the spell (2 turns). It strikes as a magical weapon with a bonus of +3 to the attack and to the damage rolls. When it scores a hit, it deals 1d8 points of damage (half slashing, half magic damage).
@@ -16,7 +16,7 @@ SPIRITUAL AXE: By calling upon Clangeddin, the caster of a Spiritual Axe spell b
 Disadvantages:
 
 - Race restricted to dwarf.
-- Alignement restricted to lawful neutral or lawful good.~
+- Alignment restricted to lawful neutral or lawful good.~
 
 @24   = ~Clangeddin's Strength~
 @25   = ~Clangeddin's Strength
@@ -101,6 +101,6 @@ Usable By:
 @68   = ~Watch what you say.~ [lk#yes5]
 @69   = ~'Twould be good if you tithed a few coins now and then. The favour of gods is worth a few gold.~ [lk#yes4]
 
-@101  = ~After the end of his adventures with the Bhaalspawn, Yeslick made his journey back to his home in the Sword Coast. Along the way, he met his old friend Taerom Thunderhammer in Beregost before deciding to start a new and important mission of his own. With his own hands, he began the process of rebuilding the Orothiar mines in the Cloakwood forest, and with it, the future of his clan. It took him five arduous years before his task was complete and his fallen home was restored to its former glory, and Yeslick dedicated every last piece of coin and influence he gathered during his time at <CHARNAME>'s side, but his efforts finally ended in success. The land, now back in the hands of its rightful owner, became a important symbol of dwarven faith and strong will.
+@101  = ~After the end of his adventures with the Bhaalspawn, Yeslick made his journey back to his home in the Sword Coast. Along the way, he met his old friend Taerom Thunderhammer in Beregost before deciding to start a new and important mission of his own. With his own hands, he began the process of rebuilding the Orothiar mines in the Cloakwood forest, and with it, the future of his clan. It took him five arduous years before his task was complete and his fallen home was restored to its former glory, and Yeslick dedicated every last piece of coin and influence he gathered during his time at <CHARNAME>'s side, but his efforts finally ended in success. The land, now back in the hands of its rightful owner, became an important symbol of dwarven faith and strong will.
 
 Yeslick, having fulfilled his last wishes and knowing his time was at hand, passed away three years later, leaving everything he had in the hands of his trusted partners and friends. His departure was a peaceful one, for his knew that his home was in trusted hands.~
