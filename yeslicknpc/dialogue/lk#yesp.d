@@ -60,4 +60,5 @@ END
 IF ~~ Yrejoine
   SAY @21 /* Harsh choice of words, ye dastard. I think I will stick to me ale, then, if that's how ye feel about it. Me ale never spoke ta me like that, anyway.  */
   = @22 /* If ye come to yer senses, ye know where ta find me. */
+  IF ~~ EXIT
 END

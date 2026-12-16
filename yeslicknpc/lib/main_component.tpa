@@ -20,9 +20,11 @@ INCLUDE ~%MOD_FOLDER%/lib/gw_functions.tpa~						// Loads macros and functions l
 INCLUDE ~%MOD_FOLDER%/lib/gw_convert_inventory_bam_to_ee.tpa~	// Loads function converting inventory BAMs to EE.
 INCLUDE ~%MOD_FOLDER%/lib/fl#add_kit_ee.tpa~
 
-ACTION_IF is_eet BEGIN
-	INCLUDE ~%MOD_FOLDER%/lib/eet.tph~
-END
+INCLUDE ~%MOD_FOLDER%/lib/eet.tph~
+
+// Spellhold can reunite the party with Imoen before chapter 4 ends.
+OUTER_SPRINT yes_imoen_missing ~Global("C#IM_ImoenStays","GLOBAL",0) !InParty("Imoen2") GlobalLT("AsylumPlot","GLOBAL",40) !GlobalGT("Chapter","GLOBAL",%bg2_chapter_4%)~
+OUTER_SPRINT yes_imoen_other ~OR(4) !Global("C#IM_ImoenStays","GLOBAL",0) InParty("Imoen2") GlobalGT("AsylumPlot","GLOBAL",39) GlobalGT("Chapter","GLOBAL",%bg2_chapter_4%)~
 
 
 /* ----------------------------------------------------------------------------- *
@@ -63,8 +65,13 @@ END
  * ---------------------- */
 PRINT @13 /* Compiling and extending scripts... */
 
-COMPILE ~%MOD_FOLDER%/scripts/lk#yesl.baf~
+COMPILE EVALUATE_BUFFER ~%MOD_FOLDER%/scripts/lk#yesl.baf~
 		~%MOD_FOLDER%/scripts/lk#yes25.baf~
+
+ACTION_IF Alaghor_kit BEGIN
+    EXTEND_BOTTOM ~lk#yesl.bcs~ ~%MOD_FOLDER%/scripts/holy_symbol.baf~
+    EXTEND_BOTTOM ~lk#yes25.bcs~ ~%MOD_FOLDER%/scripts/holy_symbol.baf~
+END
 
 EXTEND_BOTTOM ~ar2010.bcs~ ~%MOD_FOLDER%/scripts/ar2010.baf~
 
@@ -74,7 +81,7 @@ EXTEND_BOTTOM ~ar2010.bcs~ ~%MOD_FOLDER%/scripts/ar2010.baf~
  * ------------------------ */
 PRINT @12 /* Compiling dialogues... */
 
-COMPILE	~%MOD_FOLDER%/dialogue/lk#yesl.d~
+COMPILE EVALUATE_BUFFER ~%MOD_FOLDER%/dialogue/lk#yesl.d~
 		~%MOD_FOLDER%/dialogue/lk#yesj.d~
 		~%MOD_FOLDER%/dialogue/blk#yes.d~
 		~%MOD_FOLDER%/dialogue/lk#yesp.d~
