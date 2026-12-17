@@ -70,8 +70,8 @@ IF ~Global("LK#YeslickFriendTalks","GLOBAL",4)~ Yftalk2
   SAY @23 /* Ye know, as enjoyable as travelin' with ye again is, I cannae help but wonder how ol' Taerom and the fellas at Thunder Hammer Smithy are holdin' up without me. */
   ++ @24 /* Did you enjoy your time at the smithy, Yeslick? */ DO ~SetGlobal("LK#YeslickFriendTalks","GLOBAL",5)~ + Yft2a
   ++ @25 /* I honestly don't understand how you could enjoy working for that abhorrent brute. */ DO ~SetGlobal("LK#YeslickFriendTalks","GLOBAL",5)~ + Yft2b
-  + ~Global("C#IM_ImoenStays","GLOBAL",0)~ + @26 /* Then why not just go back to Beregost, dwarf? You're doing no one any good here. */ DO ~SetGlobal("LK#YeslickFriendTalks","GLOBAL",5)~ + Yft2c
-  + ~!Global("C#IM_ImoenStays","GLOBAL",0)~ + @26 /* Then why not just go back to Beregost, dwarf? You're doing no one any good here. */ DO ~SetGlobal("LK#YeslickFriendTalks","GLOBAL",5)~ + Yft2c_b
+  + ~%yes_imoen_missing%~ + @26 /* Then why not just go back to Beregost, dwarf? You're doing no one any good here. */ DO ~SetGlobal("LK#YeslickFriendTalks","GLOBAL",5)~ + Yft2c
+  + ~%yes_imoen_other%~ + @26 /* Then why not just go back to Beregost, dwarf? You're doing no one any good here. */ DO ~SetGlobal("LK#YeslickFriendTalks","GLOBAL",5)~ + Yft2c_b
 END
 
 IF ~~ Yft2a
@@ -109,10 +109,10 @@ END
 IF ~~ Yft2e
   SAY @33 /* After awhile, though, it just didn't settle with me. I felt as though I could be doin' more with me time, ye know? After wastin' all that time trapped within me mines, I feel as though I shouldn't be wastin' no more o' my time. */
   ++ @34 /* Worry not, Yeslick; I have no plans to waste any time. We have our goal set, and now we must do all we can to achieve it. */ + Yft2d
-  + ~Global("C#IM_ImoenStays","GLOBAL",0)~ + @35 /* I find it funny that you should say that, as I find myself thinking the exact opposite. After all that has happened, I would love to simply be able to rest without thinking three steps ahead. */ + Yft2f
-  + ~!Global("C#IM_ImoenStays","GLOBAL",0)~ + @35 /* I find it funny that you should say that, as I find myself thinking the exact opposite. After all that has happened, I would love to simply be able to rest without thinking three steps ahead. */ + Yft2f_b
-  + ~Global("C#IM_ImoenStays","GLOBAL",0)~ + @36 /* Then why don't we simply part ways now? You are obviously wasting your time here; you are not wanted. */ + Yft2c
-  + ~!Global("C#IM_ImoenStays","GLOBAL",0)~ + @36 /* Then why don't we simply part ways now? You are obviously wasting your time here; you are not wanted. */ + Yft2c_b
+  + ~%yes_imoen_missing%~ + @35 /* I find it funny that you should say that, as I find myself thinking the exact opposite. After all that has happened, I would love to simply be able to rest without thinking three steps ahead. */ + Yft2f
+  + ~%yes_imoen_other%~ + @35 /* I find it funny that you should say that, as I find myself thinking the exact opposite. After all that has happened, I would love to simply be able to rest without thinking three steps ahead. */ + Yft2f_b
+  + ~%yes_imoen_missing%~ + @36 /* Then why don't we simply part ways now? You are obviously wasting your time here; you are not wanted. */ + Yft2c
+  + ~%yes_imoen_other%~ + @36 /* Then why don't we simply part ways now? You are obviously wasting your time here; you are not wanted. */ + Yft2c_b
 END
 
 IF ~~ Yft2c
@@ -135,11 +135,11 @@ END
 IF ~Global("LK#YeslickFriendTalks","GLOBAL",6)~ Yftalk3
   SAY @39 /* I never thought I'd be sayin' this, <CHARNAME>, but I think ye managed ta find a foe even more dangerous than Sarevok in this Irenicus fella. Crazy folk seem ta enjoy causin' ye strife, don't they? */
   ++ @40 /* Unfortunately, that seems to be the case. Evil seems determined to make my life hell. */ DO ~SetGlobal("LK#YeslickFriendTalks","GLOBAL",7)~ + Yft3a
-  + ~Global("C#IM_ImoenStays","GLOBAL",0)~ + @41 /* Sarevok was a far greater threat than this madman. What I had against Sarevok was personal; Irenicus is just a random lunatic who just happened to steal away Imoen. */ DO ~SetGlobal("LK#YeslickFriendTalks","GLOBAL",7)~ + Yft3b
-  + ~!Global("C#IM_ImoenStays","GLOBAL",0)~ + @291 /* Sarevok was a far greater threat than this madman. What I had against Sarevok was personal; Irenicus is just a random lunatic who just happened to torture me and my friends. */ DO ~SetGlobal("LK#YeslickFriendTalks","GLOBAL",7)~ + Yft3b
+  + ~%yes_imoen_missing%~ + @41 /* Sarevok was a far greater threat than this madman. What I had against Sarevok was personal; Irenicus is just a random lunatic who just happened to steal away Imoen. */ DO ~SetGlobal("LK#YeslickFriendTalks","GLOBAL",7)~ + Yft3b
+  + ~%yes_imoen_other%~ + @291 /* Sarevok was a far greater threat than this madman. What I had against Sarevok was personal; Irenicus is just a random lunatic who just happened to torture me and my friends. */ DO ~SetGlobal("LK#YeslickFriendTalks","GLOBAL",7)~ + Yft3b
   ++ @42 /* He is no more a threat than any other foe I have defeated. He will get what he deserves in due time. */ DO ~SetGlobal("LK#YeslickFriendTalks","GLOBAL",7)~ + Yft3a
-  + ~Global("C#IM_ImoenStays","GLOBAL",0)~ + @43 /* Apparently so. Proof of this is quite evident given your determination to pester me with these inane conversations. Begone, dwarf! */ DO ~SetGlobal("LK#YeslickFriendTalks","GLOBAL",7)~ + Yft3c
-  + ~!Global("C#IM_ImoenStays","GLOBAL",0)~ + @43 /* Apparently so. Proof of this is quite evident given your determination to pester me with these inane conversations. Begone, dwarf! */ DO ~SetGlobal("LK#YeslickFriendTalks","GLOBAL",7)~ + Yft3c_b
+  + ~%yes_imoen_missing%~ + @43 /* Apparently so. Proof of this is quite evident given your determination to pester me with these inane conversations. Begone, dwarf! */ DO ~SetGlobal("LK#YeslickFriendTalks","GLOBAL",7)~ + Yft3c
+  + ~%yes_imoen_other%~ + @43 /* Apparently so. Proof of this is quite evident given your determination to pester me with these inane conversations. Begone, dwarf! */ DO ~SetGlobal("LK#YeslickFriendTalks","GLOBAL",7)~ + Yft3c_b
 END
 
 IF ~~ Yft3a
@@ -264,7 +264,7 @@ END
 IF ~~ Yft4a
   SAY @80 /* What in Clangeddin's name is the matter with ye? That's the third time today I've seen ye nod off like that, like ye was either about ta kill someone or... or ye was under the influence o' some powerful ale. */
   ++ @81 /* You noticed? (sigh) My mind is filled with thoughts of Irenicus. The closer we get to stopping him, the more impossible it seems to be... and yet that only strengthens my urge to confront him. */ + Yft4c
-  + ~Global("C#IM_ImoenStays","GLOBAL",0)~ + @82 /* I suppose I am allowing Irenicus's mind games to affect me. The more I think of what he could be doing to Imoen, the more frenzied my search for Irenicus becomes. */ + Yft4c
+  + ~%yes_imoen_missing%~ + @82 /* I suppose I am allowing Irenicus's mind games to affect me. The more I think of what he could be doing to Imoen, the more frenzied my search for Irenicus becomes. */ + Yft4c
   ++ @83 /* What are you talking about, Yeslick? There's nothing wrong with me at all. */ + Yft4d
 END
 
@@ -311,18 +311,18 @@ END
 
 IF ~~ Yft4j
   SAY @104 /* That ain't the <CHARNAME> I know... Has the hunt fer Irenicus scarred ye that deeply? Whatever plans he might have cannae compare to the damage he's already done... */
-  IF ~~ DO ~SetGlobal("YeslickFriendshipActive","GLOBAL",3)~ EXIT
+  IF ~~ EXIT
 END
 
 IF ~~  Yft4k
   SAY @105 /* So be it, <CHARNAME>... if that's what ye really want. But don't bother lookin' fer me... I'm done here. Have fun on the way ta hell. */
-  IF ~~ DO ~SetGlobal("YeslickFriendshipActive","GLOBAL",3) SetGlobal("YeslickJoined","GLOBAL",0) LeaveParty()~ EXIT
+  IF ~~ DO ~SetGlobal("LK#YeslickNoTalks","GLOBAL",1) SetGlobal("LK#YeslickGone","GLOBAL",1) SetGlobal("LK#YeslickJoined","LOCALS",0) DropInventory() LeaveParty() EscapeArea()~ EXIT
 END
 
 IF ~~  Yft4d
   SAY @106 /* Are ye sure, <PRO_GIRLBOY>? Ye know I'm here ta talk to if ye be needin' an ear. */
   ++ @107 /* ... You noticed, did you? Irenicus... my mind is flooded with thoughts of him. I feel as though the closer we get to stopping him, the more impossible our odds are... and yet that only strengthens my urge to confront him. */ + Yft4c
-  + ~Global("C#IM_ImoenStays","GLOBAL",0)~ + @108 /* I had hoped no one else had noticed; I suppose I am allowing Irenicus's mind games to affect me. The more I think of what he could be doing to Imoen, the more frenzied my search for Irenicus seems to become. */ + Yft4c
+  + ~%yes_imoen_missing%~ + @108 /* I had hoped no one else had noticed; I suppose I am allowing Irenicus's mind games to affect me. The more I think of what he could be doing to Imoen, the more frenzied my search for Irenicus seems to become. */ + Yft4c
   ++ @109 /* I'm fine, Yeslick. I appreciate your concern, but there's nothing wrong with me. */ + Yft4l
 END
 
@@ -333,12 +333,12 @@ END
 
 IF ~~  Yft4b
   SAY @111 /* Hmph! Well, iffin' that's how ye think o' me, then I'll not bother! */
-  IF ~~ DO ~SetGlobal("YeslickFriendshipActive","GLOBAL",3)~ EXIT
+  IF ~~ DO ~SetGlobal("LK#YeslickNoTalks","GLOBAL",1) SetGlobal("LK#YeslickFriendTalks","GLOBAL",13) SetGlobal("LK#YeslickFriendTalksImoen","GLOBAL",3)~ EXIT
 END
 
 
 // Friendship #6: Irenicus and Imoen
-IF ~Global("LK#YeslickFriendTalksImoen","GLOBAL",2)~ Yftalk5
+IF ~%yes_imoen_missing% Global("LK#YeslickFriendTalksImoen","GLOBAL",2)~ Yftalk5
   SAY @112 /* Say, <CHARNAME>... what do ye reckon Irenicus wants with Imoen? He must've had some kind o' reason fer havin' the cowlies take her with 'em ta Spellhold, eh? But what on Faerun could he be needin' a little girl fer? */
   ++ @113 /* His reasons matter not to me, Yeslick. I just want my friend back. */ DO ~SetGlobal("LK#YeslickFriendTalksImoen","GLOBAL",3)~ + Yft5a
   ++ @114 /* Maybe he's into that sort of thing. */ DO ~SetGlobal("LK#YeslickFriendTalksImoen","GLOBAL",3)~ + Yft5b
@@ -420,11 +420,8 @@ IF ~~ Yft6a
   ++ @145 /* There cannot be change unless there is someone willing to work toward it. Bare with me, Yeslick, and there might be some hope for this city. */ + Yft6c
   ++ @146 /* Every city has it's fair share of problems, Yeslick. Amn is no worse than Baldur's Gate. */ + Yft6d
 /* do not mention saving Imoen if she is already back */
-  + ~Global("C#IM_ImoenStays","GLOBAL",0)
-!GlobalGT("Chapter","GLOBAL",4)~ + @147 /* We're just going to have to turn a blind eye for now, because we have more important business to attend to. Leave the city's affairs to the local militia. */ + Yft6e
-  + ~OR(2)
-!Global("C#IM_ImoenStays","GLOBAL",0)
-GlobalGT("Chapter","GLOBAL",4)~ + @147 /* We're just going to have to turn a blind eye for now, because we have more important business to attend to. Leave the city's affairs to the local militia. */ + Yft6e_b
+  + ~%yes_imoen_missing%~ + @147 /* We're just going to have to turn a blind eye for now, because we have more important business to attend to. Leave the city's affairs to the local militia. */ + Yft6e
+  + ~%yes_imoen_other%~ + @147 /* We're just going to have to turn a blind eye for now, because we have more important business to attend to. Leave the city's affairs to the local militia. */ + Yft6e_b
 END
 
 IF ~~ Yft6c
@@ -474,12 +471,13 @@ IF ~~ Yft6b
   = @160 /* Even so... I cannae help but think we should do somethin'. If no one does anythin' ta work toward a better future fer the city, then things will always be the same. */
   = @161 /* Maybe stickin' around fer awhile would be worth it ta make things right around here? */
   ++ @162 /* Maybe you're right, Yeslick. I must say that seeing this city for what it is and not doing anything to make a difference is difficult to do. */ + Yft6c
-  ++ @147 /* We're just going to have to turn a blind eye for now, because we have more important business to attend to. Leave the city's affairs to the local militia. */ + Yft6e
+  + ~%yes_imoen_missing%~ + @147 /* We're just going to have to turn a blind eye for now, because we have more important business to attend to. Leave the city's affairs to the local militia. */ + Yft6e
+  + ~%yes_imoen_other%~ + @147 /* We're just going to have to turn a blind eye for now, because we have more important business to attend to. Leave the city's affairs to the local militia. */ + Yft6e_b
 END
 
 
 // friendship: Drow talk
-IF ~Global("LK#YeslickDrowTalk","GLOBAL",2)~ Yftd.intro
+IF ~Global("PlayerLooksLikeDrow","GLOBAL",1) Global("LK#YeslickDrowTalk","GLOBAL",2)~ Yftd.intro
   SAY @163 /* These drow do me' chops in, <CHARNAME>. Bloody lot o' ne'er-do-wells... not a good one o' 'em, if ye ask me. I cannae wait ta see the back o' this place. */
   ++ @164 /* You and me both. */ DO ~SetGlobal("LK#YeslickDrowTalk","GLOBAL",3)~ + Yftda
   ++ @165 /* I don't mind it here. The lies, the intrigue... it's a little exciting, don't you think? */ DO ~SetGlobal("LK#YeslickDrowTalk","GLOBAL",3)~ + Yftdb
@@ -775,9 +773,9 @@ END
 
 // ORDERS FROM RENAL TO KILL MAE'VAR
 I_C_T3 RENAL 45 LK#YesRenal
-  == LK#YESJ IF ~Global("C#IM_ImoenStays","GLOBAL",0)
+  == LK#YESJ IF ~%yes_imoen_missing%
 InParty("lk#yeslk") !StateCheck("lk#yeslk",CD_STATE_NOTVALID)~ THEN @241 /* So we're ta help a thief kill a thief, eh? Well, if it be helpin' us find Imoen, then I suppose the ends justify the means... */
-  == LK#YESJ IF ~!Global("C#IM_ImoenStays","GLOBAL",0)
+  == LK#YESJ IF ~%yes_imoen_other%
 InParty("lk#yeslk") !StateCheck("lk#yeslk",CD_STATE_NOTVALID)~ THEN @293 /* So we're ta help a thief kill a thief, eh? Well, if it be helpin' us find Irenicus, then I suppose the ends justify the means... */
   == RENAL @242 /* The ends *always* justify the means, my short friend. */
 END
@@ -791,10 +789,10 @@ END
 
 
 // MEETING EDWIN
-INTERJECT EDWIN 0 LK#YesEdwinMeet
+I_C_T EDWIN 35 LK#YesEdwinMeet
   == LK#YESJ IF ~InParty("lk#yeslk") !StateCheck("lk#yeslk",CD_STATE_NOTVALID)~ THEN @245 /* So we're ta join forces with the mageling again, eh? Fine, as long as he donnae try anythin' funny. */
-  == LK#YESJ IF ~InParty("Edwun") !StateCheck("Edwin",CD_STATE_NOTVALID)~ THEN @246 /* I assure you, dwarf, that there is nothing amusing about the business we must attend to. (No doubt, though, that this simpleton will find amusement in just about anything). */
-COPY_TRANS EDWIN 35
+  == EDWIN @246 /* I assure you, dwarf, that there is nothing amusing about the business we must attend to. (No doubt, though, that this simpleton will find amusement in just about anything). */
+END
 
 
 // LT. AEGISFIELD AND THE SKINNING
@@ -851,9 +849,9 @@ END
 
 // HELPING JERMIEN
 I_C_T JUGJER01 18 LK#YesJerm
-  == LK#YESJ IF ~Global("C#IM_ImoenStays","GLOBAL",0)
+  == LK#YESJ IF ~%yes_imoen_missing%
 InParty("lk#yeslk") !StateCheck("lk#yeslk",CD_STATE_NOTVALID)~ THEN @257 /* I tire o' helpin' these Cowlies! Ain't they the ones who kidnapped Imoen? Why does it seem we're always bein' stuck helpin' them out everywhere we go, then? */
-  == JUGJER01 IF ~Global("C#IM_ImoenStays","GLOBAL",0)
+  == JUGJER01 IF ~%yes_imoen_missing%
 InParty("lk#yeslk") !StateCheck("lk#yeslk",CD_STATE_NOTVALID)~ THEN @258 /* What are you standing around for, then? Off with you! My experiments will wait for no man! */
 END
 
@@ -980,7 +978,7 @@ END
 
 IF ~~ LK#YeslickToL_2
   SAY @281 /* Harsh words, <PRO_GIRLBOY>, and not one I would be expectin' ta hear from ye after all we've been through together. I would have liked ta think ye thought better o' me after what I been through ta prove meself loyal and true. */
-  IF ~~ DO ~SetGlobal("LK#YeslickJoined","GLOBAL",0) DropInventory() LeaveParty() EscapeArea()~ + LK#YeslickToL_3
+  IF ~~ DO ~SetGlobal("LK#YeslickJoined","LOCALS",0) DropInventory() LeaveParty() EscapeArea()~ + LK#YeslickToL_3
 END
 
 IF ~~ LK#YeslickToL_3
@@ -991,7 +989,7 @@ END
 
 // Area interjections
 // INSIDE THE DEMON PLANE IN THE PLANAR SPHERE
-IF ~Global("LK#YeslickPlane","GLOBAL",2)~ LK#YesPlane
+IF ~AreaCheck("AR0414") Global("LK#YeslickPlane","GLOBAL",2)~ LK#YesPlane
   SAY @283 /* By Clageddin's 'ammer... what is this place? Quickly, <CHARNAME>; lets find what we be needin' and leave this foul realm! */
   IF ~~ DO ~IncrementGlobal("LK#YeslickPlane","GLOBAL",1)~ EXIT
 END
@@ -1003,7 +1001,7 @@ IF ~Global("LK#YeslickFirkraag","GLOBAL",1)~ LK#YesFirkraag
 END
 
 // ADALON'S MISSION
-IF ~Global("LK#YeslickAdalon","GLOBAL",2)~ LK#YesAdalon
+IF ~Global("PlayerLooksLikeDrow","GLOBAL",1) Global("LK#YeslickAdalon","GLOBAL",2)~ LK#YesAdalon
   SAY @285 /* We're ta sneak into the drow city? Bah! Subtlety isn't one o' me strong points, <CHARNAME>. I donnae like sneakin' around when our problems could jus' as easily be solved by bashin' some drow heads in. */
   IF ~~ DO ~IncrementGlobal("LK#YeslickAdalon","GLOBAL",1)~ EXIT
 END

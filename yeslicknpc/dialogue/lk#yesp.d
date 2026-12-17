@@ -36,12 +36,12 @@ END
 
 IF ~~ Yrejoina
   SAY @13 /* Music ta me ears, <CHARNAME>! Believe it or not, sittin' here and swillin' ale day in and day out was beginnin' ta grow old. */
-  IF ~~ DO ~JoinParty() SetGlobal("LK#YeslickJoined","LOCALS",1)~ EXIT
+  IF ~~ DO ~SetGlobal("LK#YeslickJoined","LOCALS",1) JoinParty()~ EXIT
 END
 
 IF ~~ Yrejoinb
   SAY @14 /* Ha! I'd like ta see ye last a day in me old mines, <PRO_LADLASS>. I'm more fit than ye seem ta think! Now, let us get goin'! I spent enough time in this noisy bar! */
-  IF ~~ DO ~JoinParty() SetGlobal("LK#YeslickJoined","LOCALS",1)~ EXIT
+  IF ~~ DO ~SetGlobal("LK#YeslickJoined","LOCALS",1) JoinParty()~ EXIT
 END
 
 IF ~~ Yrejoinc
@@ -60,4 +60,5 @@ END
 IF ~~ Yrejoine
   SAY @21 /* Harsh choice of words, ye dastard. I think I will stick to me ale, then, if that's how ye feel about it. Me ale never spoke ta me like that, anyway.  */
   = @22 /* If ye come to yer senses, ye know where ta find me. */
+  IF ~~ EXIT
 END

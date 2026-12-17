@@ -1,11 +1,11 @@
-![Latest Release](https://img.shields.io/github/v/release/SpellholdStudios/Yeslick_NPC?include_prereleases&color=darkred)<a name="top" id="top"> </a>
+![Latest Release](https://img.shields.io/github/v/release/Spellhold-Studios/Yeslick-NPC?include_prereleases&color=darkred)<a name="top" id="top"> </a>
 ![Platform](https://img.shields.io/static/v1?label=platform&message=windows%20%7C%20macos%20%7C%20linux&color=informational)
-![Language](https://img.shields.io/static/v1?label=language&message=English&color=limegreen)
+![Language](https://img.shields.io/static/v1?label=language&message=English%20%7C%20Simplified%20Chinese&color=limegreen)
 
-<div align="center"><h1></a>Yeslick NPC</h1>
+<div align="center"><h1>Yeslick NPC</h1>
 
 <h3>A Spellhold Studios mod for Baldur's Gate II: ToB (classical and EE games),<br>
-Baldur's Gate Trilogy and EET<h3>
+Baldur's Gate Trilogy and EET</h3>
 
 </div><br />
 
@@ -14,9 +14,9 @@ Baldur's Gate Trilogy and EET<h3>
  **Mod Forum:** <a href="http://www.shsforums.net/forum/609-yeslick/">Yeslick</a><br /><br />
 
 
-[Read the mod's readme](http://spellholdstudios.github.io/readmes/yeslicknpc-readme-english.html).
+[Read the mod's readme](yeslicknpc/readme/yeslicknpc-readme-english.html).
 
-[Download the mod at Spellhold Studios](http://www.shsforums.net/files/file/992-yeslick/).<br>
+[Download the latest release](https://github.com/Spellhold-Studios/Yeslick-NPC/releases/latest).<br>
 
 &nbsp;
 
@@ -115,7 +115,7 @@ The number of each is the component DESIGNATED number which gives it a fixed ins
 A: Yes.
 
 **Q: Where do I pick him up?**  
-A: You can pick Yeslick up in the top left hand corner of Vyatri's Pub in Trademeet.
+A: You can pick Yeslick up in the top left hand corner of Vyatri's Pub in Trademeet. If you politely decline his offer, he will wait there for you.
 
 **Q: Is he very talkative?**  
 A: Yeslick is not a hugely talkative dwarf, but he does have many banters with NPCs and a variety of discussions with the PC throughout the game.
@@ -179,7 +179,24 @@ A: Absolutely, you don't need our permission to do crossmod with Yeslick.
 
 ## <a name="versions" id="versions"></a>Versions History
 
-##### Versions 4.0 (18 April 2020)
+##### Version 5.1 (unreleased)
+
+- Added a Simplified Chinese translation by Yoshimo0417.
+- Integrated 11jo's kit and dialogue updates, including Argent77's multiclass work. On Enhanced Editions, the Alaghor now uses the Fighter/Cleric class and high-level abilities.
+- Yeslick now waits at Vyatri's Pub if you politely decline his first offer to join. You can return and recruit him later.
+- Fixed dismissal and rejoining in Shadows of Amn and Throne of Bhaal. Asking Yeslick to leave for good during his friendship dialogue now ends his journey with you.
+- Restored the Brynnlaw conversation and the third Imoen banter. Yeslick now takes Imoen's return into account when discussing her rescue.
+- Corrected the timing and conditions for six reactions, including the drow disguise, the Hidden and the Planar Sphere's demon plane.
+- Restored Edwin's reply during his first assignment and prevented interrupted Throne of Bhaal talks from restarting during combat.
+- Restricted the Holy Symbol of Clangeddin reward to the Alaghor kit.
+- Corrected English dialogue, a broken player-name token and kit descriptions.
+
+##### Version 5.0 (13 September 2020)
+
+- Added Imoen 4 Ever compatibility and adjusted dialogue for Siege of Dragonspear.
+- Fixed banter speakers, party checks, friendship timing and interjections.
+
+##### Version 4.0 (18 April 2020)
 
 - Fixed EET install.
 

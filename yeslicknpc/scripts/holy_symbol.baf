@@ -1,0 +1,12 @@
+/* ------------- *
+ *  Holy Symbol  *
+ * ------------- */
+IF
+	InParty(Myself)
+	XPGT(Myself,3825000)
+	Global("LK#YeslickHolySymbol","GLOBAL",0)
+THEN
+	RESPONSE #100
+		CreateItem("lk#ysy1i",0,0,0)
+		SetGlobal("LK#YeslickHolySymbol","GLOBAL",1)
+END
