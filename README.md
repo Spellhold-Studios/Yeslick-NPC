@@ -181,6 +181,7 @@ A: Absolutely, you don't need our permission to do crossmod with Yeslick.
 
 ##### Version 5.1 (unreleased)
 
+- Integrated 11jo's kit and dialogue updates, including Argent77's multiclass work. On Enhanced Editions, the Alaghor now uses the Fighter/Cleric class and high-level abilities.
 - Yeslick now waits at Vyatri's Pub if you politely decline his first offer to join. You can return and recruit him later.
 - Fixed dismissal and rejoining in Shadows of Amn and Throne of Bhaal. Asking Yeslick to leave for good during his friendship dialogue now ends his journey with you.
 - Restored the Brynnlaw conversation and the third Imoen banter. Yeslick now takes Imoen's return into account when discussing her rescue.
