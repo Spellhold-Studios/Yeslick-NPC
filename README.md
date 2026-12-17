@@ -1,6 +1,6 @@
 ![Latest Release](https://img.shields.io/github/v/release/Spellhold-Studios/Yeslick-NPC?include_prereleases&color=darkred)<a name="top" id="top"> </a>
 ![Platform](https://img.shields.io/static/v1?label=platform&message=windows%20%7C%20macos%20%7C%20linux&color=informational)
-![Language](https://img.shields.io/static/v1?label=language&message=English&color=limegreen)
+![Language](https://img.shields.io/static/v1?label=language&message=English%20%7C%20Simplified%20Chinese&color=limegreen)
 
 <div align="center"><h1>Yeslick NPC</h1>
 
@@ -181,6 +181,7 @@ A: Absolutely, you don't need our permission to do crossmod with Yeslick.
 
 ##### Version 5.1 (unreleased)
 
+- Added a Simplified Chinese translation by Yoshimo0417.
 - Integrated 11jo's kit and dialogue updates, including Argent77's multiclass work. On Enhanced Editions, the Alaghor now uses the Fighter/Cleric class and high-level abilities.
 - Yeslick now waits at Vyatri's Pub if you politely decline his first offer to join. You can return and recruit him later.
 - Fixed dismissal and rejoining in Shadows of Amn and Throne of Bhaal. Asking Yeslick to leave for good during his friendship dialogue now ends his journey with you.
