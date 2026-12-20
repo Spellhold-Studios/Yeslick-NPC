@@ -207,10 +207,7 @@ ACTION_IF is_eet BEGIN
 			clean_ToB_DV = "Yeslick"
 	END
 END ELSE BEGIN
-	// Keep the vanilla insertion point if another mod has replaced Yoshimo's reply.
 	OUTER_SET fatesp_string = 65027
-	OUTER_SET fatesp_state = 6
-	OUTER_SET fatesp_transition = 4
 	INCLUDE ~%MOD_FOLDER%/lib/gw_dlg_functions.tpa~
 	COMPILE EVALUATE_BUFFER ~%MOD_FOLDER%/dialogue/fatesp.d~
 END
