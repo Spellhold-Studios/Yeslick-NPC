@@ -14,7 +14,7 @@
 @13   = ~Ho, young Anomen! Ye fight well on the battlefield fer one o' so few years!~
 @14   = ~Thank you, master dwarf. I am made glad to see my battle prowess recognized.~
 @15   = ~Aye, it's 'ard not ta see it. Ye say yer only a squire, though?~
-@16   = ~ndeed. I seek membership of the Order of the Most Radiant Heart. Hopefully they will acknowledge my skill as you do.~
+@16   = ~Indeed. I seek membership of the Order of the Most Radiant Heart. Hopefully they will acknowledge my skill as you do.~
 @17   = ~I'm sure ye'll be accepted, lad, assumin' they 'ave any sense ta 'em at all.~
 @18   = ~Is that distaste I detect in your tone, my good dwarf?~
 @19   = ~Ach... ye need not worry 'bout it, lad.~
@@ -31,7 +31,7 @@
 @30   = ~But you believe in virtue and order as much as I, do you not?~
 @31   = ~Well, I think yer Order is all fine and dandy, me first impressions aside. But even so, I think they be puttin' too much value in the respect o' the Amnish people. Praisin' the gods come first, lad.~
 @32   = ~I guess what I'm tryin' ta be sayin' is that I'm more of a temple cleric than one o' yer vigilantes.~
-@33   = ~Vigilantes? I am suprised by your choice of words, master dwarf--but I'll not press the issue further.~
+@33   = ~Vigilantes? I am surprised by your choice of words, master dwarf--but I'll not press the issue further.~
 @34   = ~Ye've grown much in a short time, lad. It's done ye well.~
 @35   = ~What ails ye, Anomen? Somethin' botherin' ye?~
 @36   = ~I was thinking of my sister. I cannot help but wonder if there was something that I could have done to save her.~
@@ -42,7 +42,7 @@
 @41   = ~Anomen, I've been meanin' ta speak with ye...~
 @42   = ~About what, dwarf? Come to mock me? To renew the pain of my failures? I'm not interested in hearing your lectures.~
 @43   = ~Ye misunderstand me, lad. I've come ta speak with ye about yer faith.~
-@44   = ~What of my faith, Alaghar? Come to deride that as well, I suppose?~
+@44   = ~What of my faith, Alaghor? Come to deride that as well, I suppose?~
 @45   = ~Nay, and stop accusin' me o' otherwise! Anomen, just because ye didn't get into yer Order donnae mean yer Helm thinks any less o' ye! Ye've gotten too caught up with letting loose yer rage in recent battles. That cannae be good for yer soul.~
 @46   = ~Bah! Am I hearing right? A dwarf is trying to tutor me in the workings of the soul? I'll have none of this!~
 @47   = ~(sigh) At least I cannae say I dinnae try...~
@@ -73,7 +73,7 @@
 @72   = ~Have it yer way, then, Thayvian.~
 @73   = ~Edwin! I cannae help but be wonderin' if the aim o' yer spellslingin' could be improved.~
 @74   = ~My aim is flawless. It is your diminutive simian perception that is at fault.~
-@75   = ~So ye say, mageling, but I think yer Magic Missles an' what not are gettin' a wee bit too close ta me backside for me likin'.~
+@75   = ~So ye say, mageling, but I think yer Magic Missiles an' what not are gettin' a wee bit too close ta me backside for me likin'.~
 @76   = ~(Has this fool never learned to dodge?) Are you suggesting my aim is directed towards your... hindquarters? Spare me the nauseating thought.~
 @77   = ~Err... no, as a matter o' fact, I'm not. That wouldn't be the case, though, would it?~
 @78   = ~Of course not. Even thinking of such a low act is an insult to the greatness that is Edwin Odesseiron. (I almost pity the fool...)~
@@ -102,7 +102,7 @@
 @101  = ~Hey, wait! You lil' thief, that sandwich was mine! We ol' folk have ta eat, too, ye know!~
 @102  = ~Yeslick... are you busy? I-~
 @103  = ~Aw, come now, lass! No need ta be sayin' anythin'; that argument we had was long ago. We've both been doin' some growin' since then.~
-@104  = ~I still feel like I should apologize... taking your sandwhich really wasn't a very nice thing for me to have done.~
+@104  = ~I still feel like I should apologize... taking your sandwich really wasn't a very nice thing for me to have done.~
 @105  = ~Think nothin' of it; it was a simple prank, and I just couldn't appreciate the humour in the situation.~
 @106  = ~Hehe, okay then; as long as you're alright with everything...~
 @107  = ~Of course, lass. Now, chin up and let's move on!~
@@ -132,7 +132,7 @@
 @131  = ~Aye, that I am. Have a problem with it, gnome?~
 @132  = ~Oh, no, not at all; Clangeddin is an alright fellow, I suppose. As a matter of fact, my great-great grandfather, Bingham J. Jansen, was the first gnomish Alaghor recorded in Faerun. He was a brave warrior, you see, who left the Jansen family to live with a dwarven clan in the outskirts of Tethyr. There was no animosity between the Jansens and--~
 @133  = ~I'm afraid yer wrong there, laddie.~
-@134  = ~The first gnomish Alaghor was Belneiros Tallcrippler of Waterdeep. He lived all his life in the big city, at least three hundred or so years ago. After bein' kidnapped by a horde o' orcs and ogres and what have ye, Belneiros was rescued by a clan o' Alaghar. He was given a weapon and some armor blessed by Clangeddin, and helped destroy the horde. It was said that in the midst o' battle, Tallcrippler pledged himself to the mighty Rock O' Battle. As it were, he went on to form a group--~
+@134  = ~The first gnomish Alaghor was Belneiros Tallcrippler of Waterdeep. He lived all his life in the big city, at least three hundred or so years ago. After bein' kidnapped by a horde o' orcs and ogres and what have ye, Belneiros was rescued by a clan o' Alaghor. He was given a weapon and some armor blessed by Clangeddin, and helped destroy the horde. It was said that in the midst o' battle, Tallcrippler pledged himself to the mighty Rock O' Battle. As it were, he went on to form a group--~
 @135  = ~(By Uncle Scratchy's beard, does this guy ever stop talking?)~
 @136  = ~I see yer workin' on yet another one o' yer inventions, there, gnome. What is it that this one does?~
 @137  = ~This here is my patented Jansen De-Aging Youthifier. It's one of my first true inventions from back in my youth, but between you and me it still has several bugs in it.~
@@ -160,12 +160,12 @@
 @159  = ~An accident, ye say? How about I "accidentally" cut ye open in yer sleep, ye useless pile o' muck!~
 @160  = ~Dammit! Why do all ye sellsword types act the same? I'll have no more o' this!~
 @161  = ~By Clangeddin's 'ammer, what is that smell?!~
-@162  = ~Eh? And just why are ye lookin' at me, Alaghar?~
+@162  = ~Eh? And just why are ye lookin' at me, Alaghor?~
 @163  = ~Iffin' it be botherin' ye so much, why don't I just cut yer nose off with me axe?~
 @164  = ~I'd almost rather lose me nose than smell yer ugly hide. Just stand as far away from me as ye can, and ye can still yer axe.~
 @165  = ~What a shame; I was gettin' a little excited at the thought of cuttin' ye.~
 @166  = ~A Truesword, are ye?~
-@167  = ~Yes, that is correct. And you are an Alaghar of Clangeddin, are you not?~
+@167  = ~Yes, that is correct. And you are an Alaghor of Clangeddin, are you not?~
 @168  = ~Aye, that I am. Ye seem like a good lass, Mazzy, and a noble Truesword iffin' I ever saw one. I am honoured to be travellin' with ye.~
 @169  = ~You are too kind, Yeslick. Tell me; what is it that deems me worthy of your praise?~
 @170  = ~I'm old, Mazzy. We old folk learn to be pickin' up on things ye young folk don't notice. Fer instance, when I was watchin' ye in battle, I could see that each and every move ye made was part of some kind o' grand, master plan. Ye didn't waste a single breath!~
@@ -236,8 +236,8 @@
 @235  = ~It is a fine day ta be outside like this, wouldn't ye agree, Valygar?~
 @236  = ~A fine day indeed. I find I'm most comfortable in the wilderness like this.~
 @237  = ~Aye, nothin' is as soothin' as havin' the cool breeze brush against me beard. I can almost see why ye would live in yer cabin with yer ranger friends.~
-@238  = ~It was a lonely existance, but it was a peaceful one. To be able to bathe in the sunlight of the Umar Hills and not have to constantly worry about the damned Cowled Wizards or my lineage tearing me apart was a relief like no other. I cherish those memories above all else.~
-@239  = ~Well, lets hope that ye can return to yer cabin one day, after <CHARNAME>'s business is done with.~
+@238  = ~It was a lonely existence, but it was a peaceful one. To be able to bathe in the sunlight of the Umar Hills and not have to constantly worry about the damned Cowled Wizards or my lineage tearing me apart was a relief like no other. I cherish those memories above all else.~
+@239  = ~Well, let's hope that ye can return to yer cabin one day, after <CHARNAME>'s business is done with.~
 @240  = ~It is surprisin' ta be seein' ye still well, Viconia. I must say, I donnae expect fer ye ta adjust so well on the surface as ye 'ave done.~
 @241  = ~I do what I must to survive, inlul uss. Believe me when I say that my time on the surface has been anything but enjoyable.~
 @242  = ~And you, hargluk; are you not too old for the battlefield?~
@@ -259,7 +259,7 @@
 @258  = ~Does it ever bother ye, thief, ta be huntin' down innocent men an' women just ta collect the bounties on their heads? Is the gold really so important ta ye?~
 @259  = ~If I did not collect the bounty, someone else would. As long as I do my job, the hunger of my purse is satisfied. What difference does it make who does the job?~
 @260  = ~That's exactly what I meant, brigand! Ye not only allow things o' this sort ta go on, but ye take part in it, too? Have ye no concern o' what the gods think o' this kind of behavior?~
-@261  = ~I do not perform my job out of malice or hatred; I do it out of necessity. I am sure Illmater understands this.~
+@261  = ~I do not perform my job out of malice or hatred; I do it out of necessity. I am sure Ilmater understands this.~
 @262  = ~Ye should hope so. In fact, I better be hearin' ye pray tonight when we settle down! I'll not have a comrade o' mine lose his soul 'out o' necessity'.~
 @263  = ~What's the matter, thief? Cannae decide which innocent yer gonna rob next?~
 @264  = ~Whatever do you mean, my dwarven friend?~
