@@ -162,13 +162,16 @@ DO ~SetGlobal("LK#YeslickCernd","GLOBAL",1)~
 == BLK#YES @60 /* Oh, aye, me too; especially when we be hittin' any iron veins! */
 EXIT
 
+// Remember that Cernd has left his son at the druid grove
+ADD_TRANS_ACTION CERNDP BEGIN 10 END BEGIN END ~SetGlobal("LK#CerndSonGrove","GLOBAL",1)~
+
 // Cernd 2
 CHAIN IF ~InParty("Cernd")
 See("Cernd")
 !StateCheck("Cernd",CD_STATE_NOTVALID)
 !StateCheck("lk#yeslk",CD_STATE_NOTVALID)
 CombatCounter(0)
-Global("CerndBabyTalk","GLOBAL",1)
+Global("LK#CerndSonGrove","GLOBAL",1)
 Global("LK#YeslickCernd","GLOBAL",1)~ THEN BLK#YES LK#YeslickCernd_2
 @61 /* Cernd, are ye sure it be wise to leave yer son in the grove like ye did? */
 DO ~SetGlobal("LK#YeslickCernd","GLOBAL",2)~

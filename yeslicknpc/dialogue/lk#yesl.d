@@ -56,8 +56,14 @@ IF ~~ Yjoinc
   ++ @10 /* Thank you, but no thank you. I have no need for an old, decrepit dwarf slowing me down. */ + Yjoing
 END
 
-IF ~Global("LK#YeslickTavernSpawn","GLOBAL",1)~ Yreturn
+IF ~Global("LK#YeslickTavernSpawn","GLOBAL",1) !Gender(Player1,FEMALE)~ Yreturn
   SAY @16
+  ++ @17 + Yjoind
+  ++ @9 + Yjoinf
+END
+
+IF ~Global("LK#YeslickTavernSpawn","GLOBAL",1) Gender(Player1,FEMALE)~ Yreturn_f
+  SAY @18
   ++ @17 + Yjoind
   ++ @9 + Yjoinf
 END

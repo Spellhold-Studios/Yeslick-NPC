@@ -181,7 +181,7 @@ A: Absolutely, you don't need our permission to do crossmod with Yeslick.
 
 ##### Version 5.1 (unreleased)
 
-- Added a Simplified Chinese translation by Yoshimo0417.
+- Added a Simplified Chinese translation by Yoshimo0417, with corrections by DiabloIORI.
 - Integrated 11jo's kit and dialogue updates, including Argent77's multiclass work. On Enhanced Editions, the Alaghor now uses the Fighter/Cleric class and high-level abilities.
 - Yeslick now waits at Vyatri's Pub if you politely decline his first offer to join. You can return and recruit him later.
 - Fixed dismissal and rejoining in Shadows of Amn and Throne of Bhaal. Asking Yeslick to leave for good during his friendship dialogue now ends his journey with you.
@@ -189,6 +189,9 @@ A: Absolutely, you don't need our permission to do crossmod with Yeslick.
 - Corrected the timing and conditions for six reactions, including the drow disguise, the Hidden and the Planar Sphere's demon plane.
 - Restored Edwin's reply during his first assignment and prevented interrupted Throne of Bhaal talks from restarting during combat.
 - Restricted the Holy Symbol of Clangeddin reward to the Alaghor kit.
+- Yeslick now says "lad" or "lass" in the five lines that used an unsupported token.
+- Restored Yeslick's second banter with Cernd, about leaving his son at the druid grove.
+- Added the missing saving throw bonus to the Holy Symbol of Clangeddin's description (thanks to 11jo).
 - Corrected English dialogue, a broken player-name token and kit descriptions.
 
 ##### Version 5.0 (13 September 2020)
